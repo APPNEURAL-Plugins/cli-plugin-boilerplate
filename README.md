@@ -1,4 +1,4 @@
-# @appneural/plugin-boilerplate
+# @appneural/cli-plugin-boilerplate
 
 ## Project Overview
 
@@ -14,7 +14,7 @@ This plugin provides boilerplate code generation tools for the Appneural platfor
 ## Installation
 
 ```bash
-npm add @appneural/plugin-boilerplate
+npm add @appneural/cli-plugin-boilerplate
 ```
 
 ## Available Commands (using anx tools)

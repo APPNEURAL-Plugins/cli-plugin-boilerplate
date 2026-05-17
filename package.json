@@ -1,5 +1,5 @@
 {
-  "name": "@appneural/plugin-boilerplate",
+  "name": "@appneural/cli-plugin-boilerplate",
   "version": "0.0.2",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -23,7 +23,7 @@
   "keywords": [
     "appneural",
     "plugin",
-    "plugin-boilerplate"
+    "cli-plugin-boilerplate"
   ],
   "author": "APPNEURAL",
   "license": "MIT",
