@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This plugin provides boilerplate code generation tools for the Appneural platform. It enables users to scaffold projects, modules, and files quickly using intelligent commands and automation.
+This plugin provides boilerplate code generation tools for the APPNEURAL platform. It enables users to scaffold projects, modules, and files quickly using intelligent commands and automation.
 
 ## Benefits
 
